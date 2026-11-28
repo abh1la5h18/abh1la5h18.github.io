@@ -3,3 +3,10 @@
 @media(max-width:620px){.wrap{width:min(100% - 34px,1120px)}.site-header{height:66px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:18px 24px 22px;border-bottom:1px solid #e5ecef;flex-direction:column;align-items:flex-start;gap:14px}.nav-links.open{display:flex}.hero{padding:70px 0}.hero h1{font-size:3.5rem}.section{padding:70px 0}.research-grid,.education-grid,.skill-groups{grid-template-columns:1fr}.project{grid-template-columns:50px 1fr;gap:15px}.pub{grid-template-columns:48px 1fr;gap:12px}.timeline article{grid-template-columns:1fr;gap:5px}.contact-panel{padding:35px 25px}.footer .wrap{flex-direction:column;gap:5px}}
 
 .conference-note{margin-top:35px;padding:22px 24px;background:#19354d;border-left:3px solid #65d1c7}.conference-note h3{font-size:1rem;margin:0 0 12px}.conference-note p{font-size:.84rem;color:#c0ced7;margin:8px 0}.conference-note a{color:#68d1c7;text-decoration:none}
+
+/* Homepage profile portrait */
+.hero-name-row{display:flex;align-items:center;gap:28px;margin:0 0 16px}
+.hero-name-row h1{margin:0}
+.profile-photo{width:148px;height:148px;flex:0 0 148px;object-fit:cover;object-position:center 35%;border-radius:50%;border:4px solid rgba(102,210,200,.85);box-shadow:0 10px 30px rgba(0,0,0,.22)}
+@media(max-width:620px){.hero-name-row{gap:16px}.profile-photo{width:104px;height:104px;flex-basis:104px;border-width:3px}.hero-name-row h1{font-size:clamp(2.7rem,12vw,3.5rem)}}
+@media(max-width:390px){.hero-name-row{align-items:flex-start;flex-direction:column}.profile-photo{width:112px;height:112px;flex-basis:112px}}
