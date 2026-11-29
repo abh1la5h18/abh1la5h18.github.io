@@ -19,3 +19,12 @@
 @media(max-width:850px){.hero-name-row{gap:18px}.hero-name-row h1{font-size:clamp(2.8rem,7.5vw,4.6rem)}.profile-photo{width:94px;height:94px;flex-basis:94px}}
 @media(max-width:620px){.hero-name-row{flex-wrap:wrap;gap:14px}.hero-name-row h1{font-size:clamp(2.25rem,8.2vw,3.5rem)}.profile-photo{width:82px;height:82px;flex-basis:82px}}
 @media(max-width:390px){.hero-name-row{flex-direction:row;align-items:center}.hero-name-row h1{font-size:clamp(2rem,8vw,2.7rem)}.profile-photo{width:68px;height:68px;flex-basis:68px}}
+
+
+/* Header wordmark and profile image inside current-position card */
+.brand{letter-spacing:-.065em}
+.brand span{display:none}
+.hero-name-row{display:block}
+.card-profile-photo{display:block;width:126px;height:126px;object-fit:cover;object-position:center 35%;border-radius:12px;border:3px solid rgba(102,210,200,.9);box-shadow:0 8px 24px rgba(0,0,0,.2);margin:0 0 24px;position:relative;z-index:1}
+.hero-card .card-label,.hero-card h2,.hero-card p{position:relative;z-index:1}
+@media(max-width:620px){.card-profile-photo{width:108px;height:108px;border-radius:10px}}
